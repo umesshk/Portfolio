@@ -6,6 +6,7 @@ import { FaCss3, FaHtml5, FaNodeJs, FaReact } from "react-icons/fa";
 import { RiNextjsFill, RiTailwindCssFill } from "react-icons/ri";
 import { SiCplusplus, SiExpress, SiMongodb, SiPrisma, SiSocketdotio, SiTypescript } from "react-icons/si";
 import { slideUp } from "./Hero";
+import { BiLogoGoLang } from "react-icons/bi";
 import { IoLogoJavascript } from "react-icons/io";
 
 const skillCategories = [
@@ -25,6 +26,7 @@ const skillCategories = [
       { name: "JavaScript", icon: <IoLogoJavascript className="text-yellow-300" />},
       { name: "TypeScript", icon: <SiTypescript className="text-blue-500" /> },
       { name: "C/C++", icon: <SiCplusplus className="text-blue-600" />},
+      { name: "Go", icon:  <BiLogoGoLang  className="text-cyan-300" />},
     ],
   },
   {
